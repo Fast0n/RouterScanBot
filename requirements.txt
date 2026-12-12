@@ -1,3 +1,4 @@
 requests
 speedtest-cli
+telepot
 validators
